@@ -1,4 +1,4 @@
-# CalcLang Compiler
+# caclang
 
 A hand-written **DFA scanner**, **recursive-descent parser**, **code generator** and
 **virtual machine** (plus a direct **evaluator**) for a small calculator language, with a dark-theme **Tkinter** desktop GUI.
@@ -92,4 +92,3 @@ automatically. (Headless Linux: `xvfb-run -a python -m unittest discover tests`.
 
 Useful command-line demos: `python -m core.lexer FILE`, `python -m core.parser FILE`,
 `python -m core.evaluator FILE`, `python -m core.grammar`.
-
